@@ -1,4 +1,4 @@
-> [Wiki Home](Home) ▸
+> [Wiki](Home) ▸
 
 Welcome to the react-d3 wiki!
 
