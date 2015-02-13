@@ -10,8 +10,8 @@ react-d3 uses [semantic versioning](http://semver.org). The current version of r
 
 The following charts are available:
 
-* BarChart
-* LineChart
+* [BarChart](BarChart)
+* [LineChart](LineChart)
 * PieChart
 * AreaChart
 * Treemap
