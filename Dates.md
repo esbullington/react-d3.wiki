@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ [[API]] ▸ **Dates**
+
 Currently, dates are supported in the multiseries charts, including `LineChart`, `ScatterChart`, `AreaChart`.  You can pass date objects in directly, or use an accessor to create a date from a UNIX date number:
 
 ```
