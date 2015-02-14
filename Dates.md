@@ -19,6 +19,7 @@ var data = {
     }     
   }
   yAccessor={(d)=>d.y}
+  xAxisTickInterval={{unit: 'year', interval: 2}}
 />
 ```
 
@@ -40,5 +41,6 @@ var data = {
     }     
   }
   yAccessor={(d)=>d.y}
+  xAxisTickInterval={{unit: 'year', interval: 2}}
 />
 ```
