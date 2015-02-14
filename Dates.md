@@ -4,7 +4,10 @@ Currently, dates are supported in the multiseries charts, including `LineChart`,
 var LineChart = require('react-d3').LineChart;
 
 var data = {
-  'series 1': [ { x: 1423915030039, y: 11.2 }, { x: 1423913330040, y: 2.1 } ]
+  'series 1': [ 
+    { x: 1423915030039, y: 11.2 },
+    { x: 1423913330040, y: 2.1 }
+  ]
 };
 
 <LineChart
@@ -21,7 +24,10 @@ or use d3's `d3.time.format` to parse string dates:
 
 ```
 var data = {
-  'series 1': [ { x: '2014-07-10', y: 1.2 }, { x: '2014-10-15', y: 22.1 } ]
+  'series 1': [ 
+    { x: '2014-07-10', y: 1.2 },
+    { x: '2014-10-15', y: 22.1 }
+  ]
 }
 
 <LineChart
