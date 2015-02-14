@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Chart Types**
+> [Wiki](Home) ▸ [API](API) ▸ **Chart Types**
 
 The following charts types are available:
 
