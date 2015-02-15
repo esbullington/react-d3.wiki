@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [[API]] ▸ **Dates**
 
-Currently, dates are supported in the multiseries charts, including `LineChart`, `ScatterChart`, `AreaChart`.  You can pass date objects in directly, or use an accessor to create a date from a UNIX date number:
+Currently, dates are supported in the multiseries charts, including `LineChart`, `ScatterChart`, `AreaChart`.  You can pass date objects in directly, or use an accessor to create a date from a UNIX date number.  You should make sure to also include an `xAxisTickInterval` or yAxisTickInterval` indicating the time unit and interval:
 
 ```
 var LineChart = require('react-d3').LineChart;
@@ -19,6 +19,7 @@ var data = {
     }     
   }
   yAccessor={(d)=>d.y}
+  xAxisTickInterval={{unit: 'year', interval: 2}}
 />
 ```
 
@@ -40,5 +41,6 @@ var data = {
     }     
   }
   yAccessor={(d)=>d.y}
+  xAxisTickInterval={{unit: 'year', interval: 2}}
 />
 ```
