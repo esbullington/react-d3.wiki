@@ -13,13 +13,13 @@ __*note: the `className` features stated below are not complete in current relea
 `className` should be stated explicitly for each svg component (including `<rect>`, `<circle>` etc) for flexibility and testability.
 
 ####Parent Element
-Each chart should have a unique `className` property at the child element `<g>`  under their parent `<svg>` tag. Chart `className` should be prefixed with `rd3` following by their *small letter* module name.
+Each chart should have a unique `className` property at the parent element - `<svg>` tag, prefixed with `rd3` following by their *small letter* module name.
 ```html
-<svg>
-  <g className='rd3-barchart'>...</g>
+<svg className='rd3-barchart'>
+  <g>...</g>
 </svg>
 ```
-Table below shows className for each module.
+Table below shows className for each chart.
 
 | module name | className |
 |-----------------|---------------|
@@ -33,8 +33,8 @@ Table below shows className for each module.
 ####Child Element
 Child elements' `className` under parent element should be prefixed with parent `className` following by their element tag name.
 ```html
-<svg>
-  <g className='rd3-barchart'>
+<svg className='rd3-barchart'>
+  <g>
     <g>
       <rect className=`rd3-barchart-rect .../>
       <rect className=`rd3-barchart-rect .../>
@@ -52,9 +52,9 @@ Currently there are 2 default className for each axis.
 
 When you include axis in a chart, please add another `className` for them. It should be prefixed by the parent `className` followed by `-axes`.  Again, taking `barChart` as example
 ```html
-<svg>
-  <g className='rd3-barchart'>
-    <g><rect className=`rd3-barchart-rect .../></g>
+<svg className='rd3-barchart'>
+  <g>
+    <g><rect className=`rd3-barchart-rect .../> <rect ... /> ... </g>
     <!-- x axis -->
     <g className='rd3-barchart-axes axis x'>...</g>
     <!-- y axis -->
@@ -62,4 +62,3 @@ When you include axis in a chart, please add another `className` for them. It sh
   </g>
 </svg>
 ```
-
