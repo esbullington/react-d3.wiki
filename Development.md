@@ -10,7 +10,7 @@ Otherwise, you can run `npm run watch` and experiment with local changes made to
 __*note: the `className` features stated below are not complete in current release (v0.2.0)*__
 
 ### Chart className
-`className` should be stated explicitly for each svg component (including `<rect>`, `<circle>` etc) for flexibility and testability.
+`className` should be stated explicitly for each svg component (including `<rect>`, `<circle>` etc) for maximum flexibility and testability.
 
 ####Parent Element
 Each chart should have a unique `className` property at the parent element - `<svg>` tag, prefixed with `rd3` following by their *small letter* module name.
@@ -35,9 +35,9 @@ Child elements' `className` under parent element should be prefixed with parent 
 ```html
 <svg className='rd3-barchart'>
   <g>
-    <g>
-      <rect className=`rd3-barchart-rect .../>
-      <rect className=`rd3-barchart-rect .../>
+    <g className='rd3-barchart-bars'>
+      <rect .../>
+      <rect .../>
       ...
     </g>
     ...
