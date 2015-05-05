@@ -16,7 +16,14 @@ This mixin provides common properties for all Cartesian-style charts.
 * **colorAccessor** - this return value of function is passed into **colors**
   * Type: `React.PropTypes.func`
   * Default: `(d, idx) => idx` where `d` is the datum being operated on, and `idx` is the index in the array of datums
-  * Example call (while inside of a map over the datum array): `var fill = props.colors(props.colorAccessor(d, idx))`
+  * Example call: 
+    
+    ```javascript
+    datumArray.map(function(d, idx) {
+      var fill = props.colors(props.colorAccessor(d, idx));
+      // pass fill to whatever you want to color, such as a line on a LineChart
+    }
+    ```
 
 * **data** - this is the datum array, in the required format, that is passed into your chart
   * Type: `React.propTypes.oneOfType([React.PropTypes.array, React.PropTypes.object])`
