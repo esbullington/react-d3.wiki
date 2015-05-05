@@ -8,7 +8,7 @@ Using Browserify, you can import `react-d3` to a variable name of your choosing.
 
 react-d3 uses [semantic versioning](http://semver.org). Using the above example of `rd3` as library name, the current version of react-d3 would available under `rd3.version`.
 
-### Chart Types
+### Charts
 
 There are various chart types available, including Cartesian and non-Cartesian charts. Please check [Chart Types](Chart-Types) for the full list.
 
