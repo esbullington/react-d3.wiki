@@ -11,3 +11,7 @@ react-d3 uses [semantic versioning](http://semver.org). Using the above example 
 ### Chart Types
 
 There are various chart types available, including Cartesian and non-Cartesian charts. Please check [Chart Types](Chart-Types) for the full list.
+
+### Mixins
+
+Currently there is only a single mixin, the [CartesianChartPropsMixin](CartesianChartPropsMixin) which provides common features for all Cartesian-style charts.
