@@ -22,7 +22,7 @@ This mixin provides common properties for all Cartesian-style charts.
     datumArray.map(function(d, idx) {
       var fill = props.colors(props.colorAccessor(d, idx));
       // pass fill to whatever you want to color, such as a line on a LineChart
-    }
+    });
     ```
 
 * **data** - this is the datum array, in the required format, that is passed into your chart
