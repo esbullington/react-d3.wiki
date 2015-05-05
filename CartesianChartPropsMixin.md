@@ -16,7 +16,7 @@ This mixin provides common properties for all Cartesian-style charts.
 * **colorAccessor** - this return value of function is passed into **colors**
   * Type: `React.PropTypes.func`
   * Default: `(d, idx) => idx` where `d` is the datum being operated on, and `idx` is the index in the array of datums
-  * Example call: 
+  * How it is used: 
     
     ```javascript
     datumArray.map(function(d, idx) {
