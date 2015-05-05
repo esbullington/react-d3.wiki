@@ -14,4 +14,4 @@ There are various charts available, including Cartesian and non-Cartesian charts
 
 ### Mixins
 
-Currently there is only a single mixin, the [CartesianChartPropsMixin](CartesianChartPropsMixin) which provides common features for all Cartesian-style charts.
+Currently there is only a single mixin, the [CartesianChartPropsMixin](CartesianChartPropsMixin), which provides common features for all Cartesian-style charts.
