@@ -1,10 +1,13 @@
 > [Wiki](Home) ▸ [API](API) ▸ **Chart Types**
 
-The following charts types are available:
+### Chart Types
 
-* [BarChart](BarChart)
-* [LineChart](LineChart)
+(All charts implement the common base [Chart](Chart), which can be of form [BasicChart](BasicChart) or [LegendChart](LegendChart).)
+* **Cartesian Charts** (charts which implement the [CartesianChartPropsMixin](CartesianChartPropsMixin))
+  * [AreaChart](AreaChart)
+  * [BarChart](BarChart)
+  * [LineChart](LineChart)
+  * [ScatterChart](ScatterChart)
+* [CandlestickChart](CandlestickChart)
 * [PieChart](PieChart)
-* [AreaChart](AreaChart)
 * [Treemap](Treemap)
-* [ScatterChart](ScatterChart)
