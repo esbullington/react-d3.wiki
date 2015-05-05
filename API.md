@@ -4,7 +4,9 @@ At the moment, react-d3 only officially supports Node/NPM/browserify, although a
 
 Using Browserify, you can import `react-d3` to a variable name of your choosing.  Throughout the documentation, the top-level variable name `rd3` is used:
 
-`var rd3 = require('react-d3');`
+```javascript
+var rd3 = require('react-d3');
+```
 
 react-d3 uses [semantic versioning](http://semver.org). Using the above example of `rd3` as library name, the current version of react-d3 would available under `rd3.version`.
 
