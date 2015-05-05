@@ -11,7 +11,7 @@ This mixin provides common properties for all Cartesian-style charts.
 
 * **colors** - a function that generates a color to be used for a fill. This is often implemented as a [d3 ordinal color scale](https://github.com/mbostock/d3/wiki/Ordinal-Scales#categorical-colors)
   * Type: `React.PropTypes.func`
-  * Default: `[d3.scale.category20c()](https://github.com/mbostock/d3/wiki/Ordinal-Scales#category20c)`
+  * Default: [`d3.scale.category20c()`](https://github.com/mbostock/d3/wiki/Ordinal-Scales#category20c)
 
 * **colorAccessor** - this return value of function is passed into **colors**
   * Type: `React.PropTypes.func`
