@@ -3,11 +3,10 @@
 ### Chart Types
 
 (All charts implement the common base [Chart](Chart), which can be of form [BasicChart](BasicChart) or [LegendChart](LegendChart).)
-* **Cartesian Charts** (charts which implement the [CartesianChartPropsMixin](CartesianChartPropsMixin))
-  * [AreaChart](AreaChart)
-  * [BarChart](BarChart)
-  * [LineChart](LineChart)
-  * [ScatterChart](ScatterChart)
+* [AreaChart](AreaChart)
+* [BarChart](BarChart)
 * [CandlestickChart](CandlestickChart)
+* [LineChart](LineChart)
 * [PieChart](PieChart)
+* [ScatterChart](ScatterChart)
 * [Treemap](Treemap)
