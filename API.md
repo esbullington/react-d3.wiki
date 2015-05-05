@@ -10,7 +10,7 @@ react-d3 uses [semantic versioning](http://semver.org). Using the above example 
 
 ### Charts
 
-There are various chart types available, including Cartesian and non-Cartesian charts. Please check [Chart Types](Chart-Types) for the full list.
+There are various charts available, including Cartesian and non-Cartesian charts. Please check [Chart Types](Chart-Types) for the full list.
 
 ### Mixins
 
