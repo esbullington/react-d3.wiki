@@ -23,7 +23,7 @@ _**Warning**: since this software is still in its Alpha state, a chart that impl
     ```javascript
     datumArray.map(function(d, idx) {
       var fill = props.colors(props.colorAccessor(d, idx));
-      // Fill gets passed to the things we are coloring, such as lines on a LineChart
+      // fill gets passed to the things we are coloring, such as lines on a LineChart
     });
     ```
 
