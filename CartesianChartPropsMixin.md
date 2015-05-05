@@ -15,7 +15,7 @@ _**Warning**: since this software is still in its Alpha state, a chart that impl
   * Type: `React.PropTypes.func`
   * Default: [`d3.scale.category20c()`](https://github.com/mbostock/d3/wiki/Ordinal-Scales#category20c)
 
-* **colorAccessor** - this return value of function is passed into **colors**
+* **colorAccessor** - the return value of this function is passed into **colors**
   * Type: `React.PropTypes.func`
   * Default: `(d, idx) => idx` where `d` is the datum being operated on, and `idx` is the index in the array of datums
   * How it is used: 
@@ -30,6 +30,26 @@ _**Warning**: since this software is still in its Alpha state, a chart that impl
 * **data** - this is the datum array, in the required format, that is passed into your chart
   * Type: `React.propTypes.oneOfType([React.PropTypes.array, React.PropTypes.object])`
   * Default: `[]`
+
+* **height** - the height of the chart
+  * Type: `React.PropTypes.number`
+  * Default: 200
+
+* **legend** - turn the legend on or off
+  * Type: `React.PropTypes.bool`
+  * Default: `false`
+
+* **legendOffset** - distance between the legend and the chart
+  * Type: `React.PropTypes.number`
+  * Default: `120`
+
+* **width** - the width of the chart
+  * Type: `React.PropTypes.number`
+  * Default: `400`
+
+* **xAccessor** - the function used to access the values from that data that will be mapped to the x-axis
+  * Type: `React.PropTypes.func`
+  * Default: `(d) => d.x`
 
 * **xAxisFormatter** - a string formatting function for the x-axis
   * Type: `React.PropTypes.func`
@@ -54,6 +74,10 @@ _**Warning**: since this software is still in its Alpha state, a chart that impl
 * **xOrient** - x-axis location
   * Type: `React.PropTypes.oneOf(["top", "bottom"])`
   * Default `bottom`
+
+* **yAccessor** - the function used to access the values from that data that will be mapped to the y-axis
+  * Type: `React.PropTypes.func`
+  * Default: `(d) => d.y`
 
 * **yAxisFormatter** - a string formatting function for the y-axis
   * Type: `React.PropTypes.func`
