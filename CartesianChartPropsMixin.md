@@ -11,7 +11,7 @@ _**Warning**: since this software is still in its Alpha state, a chart that impl
   * Type: `React.PropTypes.string`
   * Default: `'#000'`
 
-* **colors** - a function that generates a color to be used for a fill. This is often implemented as a [d3 ordinal color scale](https://github.com/mbostock/d3/wiki/Ordinal-Scales#categorical-colors)
+* **colors** - a function that generates a hexadecimal color string to be used for a fill. This is often implemented as a [d3 ordinal color scale](https://github.com/mbostock/d3/wiki/Ordinal-Scales#categorical-colors)
   * Type: `React.PropTypes.func`
   * Default: [`d3.scale.category20c()`](https://github.com/mbostock/d3/wiki/Ordinal-Scales#category20c)
 
