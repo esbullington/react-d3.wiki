@@ -21,9 +21,15 @@ _**Warning**: since this software is still in its Alpha state, a chart that impl
   * How it is used: 
     
     ```javascript
-    datumArray.map(function(d, idx) {
+    var thingsToRender = datumArray.map(function(d, idx) {
       var fill = props.colors(props.colorAccessor(d, idx));
-      // fill gets passed to the things we are coloring, such as lines on a LineChart
+      return (
+        <ThingToRender
+          key={idx}
+          ...
+          fill={this.props(this.colorAccessor(d, idx))}
+          ...
+        />
     });
     ```
 
