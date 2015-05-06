@@ -78,7 +78,7 @@ _**Warning**: since this software is still in its Alpha state, a chart that impl
 
 * **xOrient** - x-axis location
   * Type: `React.PropTypes.oneOf(["top", "bottom"])`
-  * Default: `bottom`
+  * Default: `"bottom"`
 
 * **yAccessor** - the function used to access the values from that data that will be mapped to the y-axis
   * Type: `React.PropTypes.func`
@@ -106,4 +106,4 @@ _**Warning**: since this software is still in its Alpha state, a chart that impl
 
 * **yOrient** - y-axis location
   * Type: `React.PropTypes.oneOf(["left", "right"])`
-  * Default: `left`
+  * Default: `"left"`
