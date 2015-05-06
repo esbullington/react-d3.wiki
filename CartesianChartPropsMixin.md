@@ -22,7 +22,6 @@ _**Warning**: since this software is still in its Alpha state, a chart that impl
     
     ```javascript
     var thingsToRender = datumArray.map(function(d, idx) {
-      var fill = props.colors(props.colorAccessor(d, idx));
       return (
         <ThingToRender
           key={idx}
