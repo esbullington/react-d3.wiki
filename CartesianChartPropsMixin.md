@@ -29,6 +29,7 @@ _**Warning**: since this software is still in its Alpha state, a chart that impl
           fill={this.props(this.colorAccessor(d, idx))}
           ...
         />
+      );
     });
     ```
 
