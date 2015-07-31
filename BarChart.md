@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [API](API) ▸ [Chart Types](Chart Types) ▸ **BarChart**
 
-[Imgur](http://i.imgur.com/GcGXlIj.png?1)
+![rd3 Bar Chart](http://i.imgur.com/GcGXlIj.png?1)
 
 Starting from v0.3.2, we made Bar Chart into a multi-series chart (a stacked chart). So you can pass in props that is supported by [Cartesian Chart](https://github.com/esbullington/react-d3/wiki/CartesianChartPropsMixin) as well.
 
