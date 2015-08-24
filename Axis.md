@@ -9,22 +9,41 @@ The component `AxisTicks` is used to display ticks and grid lines. Grid lines go
 
 * **scale** - [https://github.com/mbostock/d3/wiki/Scales](https://github.com/mbostock/d3/wiki/Scales)
   * `React.PropTypes.func.isRequired`
-* **orient** - React.PropTypes.oneOf(['top','bottom','left','right']).isRequired,
-    orient2nd: React.PropTypes.oneOf(['top','bottom','left','right']),
-    height: React.PropTypes.number.isRequired,
-    width: React.PropTypes.number.isRequired,
-    tickArguments : React.PropTypes.array,
-    tickValues: React.PropTypes.array,
-    innerTickSize: React.PropTypes.number,
-    outerTickSize: React.PropTypes.number,
-    tickPadding: React.PropTypes.number,
-    tickFormat: React.PropTypes.func,
-    tickStroke: React.PropTypes.string,
-    gridHorizontal: React.PropTypes.bool,
-    gridVertical: React.PropTypes.bool,
-    gridHorizontalStroke: React.PropTypes.string,
-    gridVerticalStroke: React.PropTypes.string,
-    gridHorizontalStrokeWidth: React.PropTypes.number,
-    gridVerticalStrokeWidth: React.PropTypes.number,
-    gridHorizontalStrokeDash: React.PropTypes.string,
-    gridVerticalStrokeDash: React.PropTypes.string
+* **orient** - 
+  * `React.PropTypes.oneOf(['top','bottom','left','right']).isRequired`
+* **orient2nd**
+  * `React.PropTypes.oneOf(['top','bottom','left','right'])`
+* **height**
+  * `React.PropTypes.number.isRequired`
+* **width**
+  * `React.PropTypes.number.isRequired`
+* **tickArguments**
+   * `React.PropTypes.array`
+* **tickValues**
+  * `React.PropTypes.array`
+* **innerTickSize**
+  * `React.PropTypes.number`
+* **outerTickSize**
+  * `React.PropTypes.number`
+* **tickPadding**
+  * `React.PropTypes.number`
+* **tickFormat**
+  * `React.PropTypes.func`
+* **tickStroke**
+  * `React.PropTypes.string`
+* **gridHorizontal**
+  * `React.PropTypes.bool`
+* **gridVertical**
+  * `React.PropTypes.bool`
+* **gridHorizontalStroke**
+  * `React.PropTypes.string`
+* **gridVerticalStroke**
+  * `React.PropTypes.string`
+* **gridHorizontalStrokeWidth**
+  * `React.PropTypes.number`
+* **gridVerticalStrokeWidth**
+  * `React.PropTypes.number`
+* **gridHorizontalStrokeDash**
+  * `React.PropTypes.string`
+* **gridVerticalStrokeDash**
+  * `React.PropTypes.string`
