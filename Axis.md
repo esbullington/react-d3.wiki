@@ -61,8 +61,8 @@ The component `AxisTicks` is used to display ticks and grid lines. Grid lines go
 Exampel to plot a line chart:
 
     ```javascript
-<LineChart
-  legend={true}
+    <LineChart
+    legend={true}
         data={lineData}
         width='100%'
         height={400}
