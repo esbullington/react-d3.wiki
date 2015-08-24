@@ -9,14 +9,16 @@ The component `AxisTicks` is used to display ticks and grid lines. Grid lines go
 
 * **scale** - [https://github.com/mbostock/d3/wiki/Scales](https://github.com/mbostock/d3/wiki/Scales)
   * `React.PropTypes.func.isRequired`
-* **orient** - 
+* **orient** - Orientation of the ticks
   * `React.PropTypes.oneOf(['top','bottom','left','right']).isRequired`
-* **orient2nd**
+* **orient2nd** - Orientation of the ticks of the other axis. This is required thereby on the position of the second axis no grid line is plotted.
   * `React.PropTypes.oneOf(['top','bottom','left','right'])`
-* **height**
+* **height** - Hight of the drawing area of the chart which becomes the lenght of vertical grid lines.
   * `React.PropTypes.number.isRequired`
-* **width**
+  * Calculated automatically in `XYChart.jsx`
+* **width** - Width of the drawing area of the chart which becomes the lenght of horizontal grid lines.
   * `React.PropTypes.number.isRequired`
+  * Calculated automatically in `XYChart.jsx`
 * **tickArguments**
    * `React.PropTypes.array`
 * **tickValues**
