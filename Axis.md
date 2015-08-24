@@ -63,21 +63,21 @@ Exampel to plot a line chart:
 ```javascript
 <LineChart
   legend={true}
-        data={lineData}
-        width='100%'
-        height={400}
-        viewBoxObject={{
-            x: 0,
-            y: 0,
-            width: 500,
-            height: 400
-        }}
-        title="Line Chart"
-        yAxisLabel="Altitude"
-        xAxisLabel="Elapsed Time (sec)"
-        gridHorizontal={true}
-        gridVertical={true}
-        gridHorizontalStroke={'#000'}
-        gridVerticalStrokeDash={'1, 0'}
-        />
+  data={lineData}
+  width='100%'
+  height={400}
+  viewBoxObject={{
+    x: 0,
+    y: 0,
+    width: 500,
+    height: 400
+  }}
+  title="Line Chart"
+  yAxisLabel="Altitude"
+  xAxisLabel="Elapsed Time (sec)"
+  gridHorizontal={true}
+  gridVertical={true}
+  gridHorizontalStroke={'#000'}
+  gridVerticalStrokeDash={'1, 0'}
+/>
 ```
