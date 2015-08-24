@@ -52,10 +52,28 @@ The component `AxisTicks` is used to display ticks and grid lines. Grid lines go
   * `React.PropTypes.number`
   * Default: `1`
 * **gridHorizontalStrokeDash** - `stroke-dasharray` to control dashes and gaps of horizontal grid lines ([MDN Reference](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/stroke-dasharray)
-  * `React.PropTypes.string`
+  * `React.PropTypes.string`)
   * Default: `5, 5`
 * **gridVerticalStrokeDash** - `stroke-dasharray` to control dashes and gaps of vertical grid lines ([MDN Reference](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/stroke-dasharray)
-  * `React.PropTypes.string`
+  * `React.PropTypes.string`)
   * Default: `5, 5`
 
-EXAMPLE
+    <LineChart
+        legend={true}
+        data={lineData}
+        width='100%'
+        height={400}
+        viewBoxObject={{
+            x: 0,
+            y: 0,
+            width: 500,
+            height: 400
+        }}
+        title="Line Chart"
+        yAxisLabel="Altitude"
+        xAxisLabel="Elapsed Time (sec)"
+        gridHorizontal={true}
+        gridVertical={true}
+        gridHorizontalStroke={'#000'}
+        gridVerticalStrokeDash={'1, 0'}
+        />
