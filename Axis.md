@@ -33,14 +33,18 @@ The component `AxisTicks` is used to display ticks and grid lines. Grid lines go
   * `React.PropTypes.func`
 * **tickStroke**
   * `React.PropTypes.string`
-* **gridHorizontal**
+* **gridHorizontal** - Enable horizontal grid lines
   * `React.PropTypes.bool`
-* **gridVertical**
+  * Default: `false`
+* **gridVertical** - Enable vertical grid lines
   * `React.PropTypes.bool`
-* **gridHorizontalStroke**
+  * Default: `false`
+* **gridHorizontalStroke** - Color of horizontal grid line
   * `React.PropTypes.string`
-* **gridVerticalStroke**
+  * Default: `#D8D7D7`
+* **gridVerticalStroke** - Color of vertical grid line
   * `React.PropTypes.string`
+  * Default: `#D8D7D7`
 * **gridHorizontalStrokeWidth**
   * `React.PropTypes.number`
 * **gridVerticalStrokeWidth**
@@ -49,3 +53,5 @@ The component `AxisTicks` is used to display ticks and grid lines. Grid lines go
   * `React.PropTypes.string`
 * **gridVerticalStrokeDash**
   * `React.PropTypes.string`
+
+EXAMPLE
