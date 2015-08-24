@@ -58,6 +58,7 @@ The component `AxisTicks` is used to display ticks and grid lines. Grid lines go
   * `React.PropTypes.string`)
   * Default: `5, 5`
 
+    ```javascript
     <LineChart
         legend={true}
         data={lineData}
@@ -77,3 +78,4 @@ The component `AxisTicks` is used to display ticks and grid lines. Grid lines go
         gridHorizontalStroke={'#000'}
         gridVerticalStrokeDash={'1, 0'}
         />
+        ```
