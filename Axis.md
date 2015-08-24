@@ -21,17 +21,23 @@ The component `AxisTicks` is used to display ticks and grid lines. Grid lines go
   * Calculated automatically in `XYChart.jsx`
 * **tickArguments**
    * `React.PropTypes.array`
+   * Default: `[10]`
 * **tickValues**
   * `React.PropTypes.array`
+   * Default: `null`
 * **innerTickSize**
   * `React.PropTypes.number`
+   * Default: `6`
 * **outerTickSize**
   * `React.PropTypes.number`
+   * Default: `6`
 * **tickPadding**
   * `React.PropTypes.number`
+   * Default: `3`
 * **tickFormat**
   * `React.PropTypes.func`
 * **tickStroke**
+   * Default: `"#000"`
   * `React.PropTypes.string`
 * **gridHorizontal** - Enable horizontal grid lines
   * `React.PropTypes.bool`
@@ -41,10 +47,10 @@ The component `AxisTicks` is used to display ticks and grid lines. Grid lines go
   * Default: `false`
 * **gridHorizontalStroke** - Color of horizontal grid lines
   * `React.PropTypes.string`
-  * Default: `#D8D7D7`
+  * Default: `"#D8D7D7"`
 * **gridVerticalStroke** - Color of vertical grid lines
   * `React.PropTypes.string`
-  * Default: `#D8D7D7`
+  * Default: `"#D8D7D7"`
 * **gridHorizontalStrokeWidth** - Line with/thickness of horizontal grid lines
   * `React.PropTypes.number`
   * Default: `1`
@@ -53,10 +59,10 @@ The component `AxisTicks` is used to display ticks and grid lines. Grid lines go
   * Default: `1`
 * **gridHorizontalStrokeDash** - `stroke-dasharray` to control dashes and gaps of horizontal grid lines ([MDN Reference](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/stroke-dasharray))
   * `React.PropTypes.string`
-  * Default: `5, 5`
+  * Default: `"5, 5"`
 * **gridVerticalStrokeDash** - `stroke-dasharray` to control dashes and gaps of vertical grid lines ([MDN Reference](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/stroke-dasharray))
   * `React.PropTypes.string`
-  * Default: `5, 5`
+  * Default: `"5, 5"`
 
 Exampel to plot a line chart:
 
