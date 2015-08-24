@@ -59,6 +59,7 @@ The component `AxisTicks` is used to display ticks and grid lines. Grid lines go
   * Default: `5, 5`
 
 Exampel to plot a line chart:
+
     ```javascript
     <LineChart
         legend={true}
