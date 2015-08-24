@@ -5,3 +5,4 @@ The components `XAxis` and `YAxis` are made of the components
 * `AxisTicks`: Ticks and grid lines
 * `Label`: Text label of the axis
 
+## `AxisTicks`
