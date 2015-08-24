@@ -51,11 +51,11 @@ The component `AxisTicks` is used to display ticks and grid lines. Grid lines go
 * **gridVerticalStrokeWidth** - Line width/thickness of vertical grid lines
   * `React.PropTypes.number`
   * Default: `1`
-* **gridHorizontalStrokeDash** - `stroke-dasharray` to control dashes and gaps of horizontal grid lines ([MDN Reference](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/stroke-dasharray)
-  * `React.PropTypes.string`)
+* **gridHorizontalStrokeDash** - `stroke-dasharray` to control dashes and gaps of horizontal grid lines ([MDN Reference](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/stroke-dasharray))
+  * `React.PropTypes.string`
   * Default: `5, 5`
-* **gridVerticalStrokeDash** - `stroke-dasharray` to control dashes and gaps of vertical grid lines ([MDN Reference](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/stroke-dasharray)
-  * `React.PropTypes.string`)
+* **gridVerticalStrokeDash** - `stroke-dasharray` to control dashes and gaps of vertical grid lines ([MDN Reference](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/stroke-dasharray))
+  * `React.PropTypes.string`
   * Default: `5, 5`
 
 Exampel to plot a line chart:
