@@ -65,7 +65,7 @@ _**Warning**: since this software is still in its Alpha state, a chart that impl
   * Type: `React.PropTypes.string`
   * Default: none
 
-* **xAxisLabelOffset** - distance between the xAxisLabel and the y-axis
+* **xAxisLabelOffset** - distance between the xAxisLabel and the x-axis
   * Type: `React.PropTypes.number`
   * Default: `38`
 
